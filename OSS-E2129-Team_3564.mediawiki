@@ -1,0 +1,14 @@
+== E2129: Refactor auth_controller.rb & password_retrieval_controller.rb  ==
+
+__TOC__
+
+=== About Expertiza ===
+
+=== Description Of Current Project ===
+
+=== Files Modified ===
+
+=== List Of Changes ===
+
+
+
