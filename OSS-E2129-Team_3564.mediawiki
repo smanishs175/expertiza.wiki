@@ -8,16 +8,22 @@ __TOC__
 == Description Of Current Project ==
 Our goal for this project is to refactor certain files (auth_controller.rb and password_retrieval_controller.rb) to follow essential Ruby on Rails design principles.  Since this is a refactoring project, all [https://rspec.info/ RSpec] test cases must result in the same behavior as before, with no changes to the overall functionality of the code.
 
-== Files Modified ==
+== Files Modified/Added ==
 Two controller files were modified for this project:<br/>
 # auth_controller.rb (expertiza/app/controllers/auth_controller.rb)<br/>
 # password_retrieval_controller.rb (expertiza/app/controllers/password_retrieval_controller.rb)<br/>
+
+One RSpec file was added to help test filters: <br/>
+# filters.rb (expertiza/spec/support/matchers/filters.rb)<br/>
 
 === auth_controller.rb ===
 The auth_controller deals with user authentication when they try and login.  Spelling needed to be adjusted to American style.  Some comments were added and logger call locations were moved to before/after filters.
 
 === password_retrieval_controller.rb ===
 The password_retrieval_controller deals with the process of updating and resetting the password for users, in case they have forgotten their password.  Comments were needed in many places in this file, and some comments that were there before had to be modified.  A user alert had to be modified to be more clear, and a hard-coded value had to be moved to a parameter.
+
+=== filters.rb ===
+#TODO @manish
 
 == List Of Changes ==
 
@@ -26,6 +32,12 @@ Spelling was adjusted from authorised to authorized: <br/>
 #TODO: spelling_fix.png <br/>
 #TODO: spelling_fix_2.png <br/>
 
+Add a comment to explain the branches of a conjunction: <br/>
+#TODO: branch_conjunction_comment.png <br/>
+
+Add filters for loggers: <br/>
+#TODO: auth_controller_filters_before.png <br/>
+#TODO: auth_controller_filters_after.png <br/>
 
 === password_retrieval_controller.rb ===
 
