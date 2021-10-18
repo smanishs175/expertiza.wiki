@@ -18,9 +18,9 @@ One RSpec file was added to help test filters: <br/>
 
 === auth_controller.rb ===
 The auth_controller deals with user authentication when they try and login.  Spelling needed to be adjusted to American style.  Some comments were added and logger call locations were moved to before/after filters.
-Problem 1
+====Problem 1====
 Check for the spelling. Use American spellings. For example, self.authorised? should be self.authorized?. Check for similar spelling issues.
-Solution1
+====Solution1====
 We have made the spelling changes as required. We changes Authorised to Authorized
 
 
