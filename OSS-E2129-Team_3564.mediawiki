@@ -3,6 +3,7 @@
 __TOC__
 
 === About Expertiza ===
+[http://expertiza.ncsu.edu/ Expertiza] is an open source project based on [http://rubyonrails.org/ Ruby on Rails] framework.  It is a web based program that allows instructors to create and update/edit assignments/tasks, and then assigns them to students.  Students then can submit, edit, and update their assignments, as well as peer review other student's assignments.
 
 === Description Of Current Project ===
 
