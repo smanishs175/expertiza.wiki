@@ -14,8 +14,10 @@ Two controller files were modified for this project:<br/>
 2. password_retrieval_controller.rb (expertiza/app/controllers/password_retrieval_controller.rb)<br/>
 
 === auth_controller.rb ===
+TODO @Manish
 
 === password_retrieval_controller.rb ===
+The password_retrieval_controller deals with the process of updating and resetting the password for users, in case they have forgotten their password.  Comments were needed in many places in this file, and some comments that were there before had to be modified.  A user alert had to be modified to be more clear, and a hard-coded value had to be moved to a parameter.
 
 == List Of Changes ==
 
