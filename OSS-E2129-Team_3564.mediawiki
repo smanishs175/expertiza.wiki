@@ -2,21 +2,26 @@
 
 __TOC__
 
-=== About Expertiza ===
+== About Expertiza ==
 [http://expertiza.ncsu.edu/ Expertiza] is an open source project based on [http://rubyonrails.org/ Ruby on Rails] framework.  It is a web based program that allows instructors to create and update/edit assignments/tasks, and then assigns them to students.  Students then can submit, edit, and update their assignments, as well as peer review other student's assignments.
 
-=== Description Of Current Project ===
+== Description Of Current Project ==
 Our goal for this project is to refactor certain files (auth_controller.rb and password_retrieval_controller.rb) to follow essential Ruby on Rails design principles.  Since this is a refactoring project, all [https://rspec.info/ RSpec] test cases must result in the same behavior as before, with no changes to the overall functionality of the code.
 
-=== Files Modified ===
-2 controller files were modified for this project:
-1. auth_controller.rb (expertiza/app/controllers/auth_controller.rb)
-2. password_retrieval_controller.rb (expertiza/app/controllers/password_retrieval_controller.rb)
-=== List Of Changes ===
+== Files Modified ==
+Two controller files were modified for this project:<br/>
+1. auth_controller.rb (expertiza/app/controllers/auth_controller.rb)<br/>
+2. password_retrieval_controller.rb (expertiza/app/controllers/password_retrieval_controller.rb)<br/>
 
-=== Testing Details ===
+=== auth_controller.rb ===
 
-=== Future Improvements ===
+=== password_retrieval_controller.rb ===
+
+== List Of Changes ==
+
+== Testing Details ==
+
+== Future Improvements ==
 
 
 
