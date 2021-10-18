@@ -18,6 +18,9 @@ One RSpec file was added to help test filters: <br/>
 
 === auth_controller.rb ===
 The auth_controller deals with user authentication when they try and login.  Spelling needed to be adjusted to American style.  Some comments were added and logger call locations were moved to before/after filters.
+Filter loggers are added to prioritize the method calls in function: <br/>
+1. before_action :action_allowed?, only:[:login,:login_failed,:google_login] <br/>
+2. after_action :action_allowed?, only:[:logout]<br/>
 
 === password_retrieval_controller.rb ===
 The password_retrieval_controller deals with the process of updating and resetting the password for users, in case they have forgotten their password.  Comments were needed in many places in this file, and some comments that were there before had to be modified.  A user alert had to be modified to be more clear, and a hard-coded value had to be moved to a parameter.
