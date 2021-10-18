@@ -23,6 +23,14 @@ Check for the spelling. Use American spellings. For example, self.authorised? sh
 ====Solution1====
 We have made the spelling changes as required. We changes Authorised to Authorized
 
+====Problem 2====
+In line 79, I don’t understand why both branches of the conjunction are needed; there should be a comment explaining this.
+====Solution2====
+We have added comments as"Checking if both places have same params"
+
+
+
+
 
 Filter loggers are added to prioritize the method calls in function: <br/>
 1. before_action :action_allowed?, only:[:login,:login_failed,:google_login] <br/>
