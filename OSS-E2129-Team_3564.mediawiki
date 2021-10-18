@@ -18,19 +18,19 @@ One RSpec file was added to help test filters: <br/>
 
 === auth_controller.rb ===
 The auth_controller deals with user authentication when they try and login.  Spelling needed to be adjusted to American style.  Some comments were added and logger call locations were moved to before/after filters.
-====Problem 1====
+=====Problem 1=====
 Check for the spelling. Use American spellings. For example, self.authorised? should be self.authorized?. Check for similar spelling issues.
-====Solution1====
+=====Solution1=====
 We have made the spelling changes as required. We changes Authorised to Authorized
 
-====Problem 2====
+=====Problem 2=====
 In line 79, I don’t understand why both branches of the conjunction are needed; there should be a comment explaining this.
-====Solution2====
+=====Solution2=====
 We have added comments as"Checking if both places have same params"
 
-====Problem 3====
+=====Problem 3=====
 Calls to logger should be written as before_ or after_filters on a method whenever possible.
-====Solution 3====
+=====Solution 3=====
 =====About Filters=====
 Rails filters are methods that run before or after a controller's action method is executed. They are helpful when you want to ensure that a given block of code runs with whatever action method is called.
 
