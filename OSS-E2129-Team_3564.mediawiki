@@ -28,6 +28,9 @@ In line 79, I don’t understand why both branches of the conjunction are needed
 ====Solution2====
 We have added comments as"Checking if both places have same params"
 
+====Problem 3====
+Calls to logger should be written as before_ or after_filters on a method whenever possible.
+
 
 
 
