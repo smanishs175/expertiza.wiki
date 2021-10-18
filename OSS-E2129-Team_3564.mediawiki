@@ -9,7 +9,9 @@ __TOC__
 Our goal for this project is to refactor certain files (auth_controller.rb and password_retrieval_controller.rb) to follow essential Ruby on Rails design principles.  Since this is a refactoring project, all [https://rspec.info/ RSpec] test cases must result in the same behavior as before, with no changes to the overall functionality of the code.
 
 === Files Modified ===
-
+2 controller files were modified for this project:
+1. auth_controller.rb (expertiza/app/controllers/auth_controller.rb)
+2. password_retrieval_controller.rb (expertiza/app/controllers/password_retrieval_controller.rb)
 === List Of Changes ===
 
 === Testing Details ===
