@@ -14,13 +14,18 @@ Two controller files were modified for this project:<br/>
 # password_retrieval_controller.rb (expertiza/app/controllers/password_retrieval_controller.rb)<br/>
 
 === auth_controller.rb ===
-TODO @Manish
+The auth_controller deals with user authentication when they try and login.  Spelling needed to be adjusted to American style.  Some comments were added and logger call locations were moved to before/after filters.
 
 === password_retrieval_controller.rb ===
 The password_retrieval_controller deals with the process of updating and resetting the password for users, in case they have forgotten their password.  Comments were needed in many places in this file, and some comments that were there before had to be modified.  A user alert had to be modified to be more clear, and a hard-coded value had to be moved to a parameter.
 
 == List Of Changes ==
+
 === auth_controller.rb ===
+Spelling was adjusted from authorised to authorized: <br/>
+#TODO: spelling_fix.png <br/>
+#TODO: spelling_fix_2.png <br/>
+
 
 === password_retrieval_controller.rb ===
 
