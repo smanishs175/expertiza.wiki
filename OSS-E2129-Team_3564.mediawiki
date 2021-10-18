@@ -20,7 +20,9 @@ TODO @Manish
 The password_retrieval_controller deals with the process of updating and resetting the password for users, in case they have forgotten their password.  Comments were needed in many places in this file, and some comments that were there before had to be modified.  A user alert had to be modified to be more clear, and a hard-coded value had to be moved to a parameter.
 
 == List Of Changes ==
-password_retrieval_controller.rb:<br/>
+=== auth_controller.rb ===
+
+=== password_retrieval_controller.rb ===
 
 Method check_reset_url was renamed to a more descriptive check_token_validity: <br/>
 #TODO: check_token_validity.png <br/>
