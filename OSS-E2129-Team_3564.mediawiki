@@ -10,8 +10,8 @@ Our goal for this project is to refactor certain files (auth_controller.rb and p
 
 == Files Modified ==
 Two controller files were modified for this project:<br/>
-1. auth_controller.rb (expertiza/app/controllers/auth_controller.rb)<br/>
-2. password_retrieval_controller.rb (expertiza/app/controllers/password_retrieval_controller.rb)<br/>
+# auth_controller.rb (expertiza/app/controllers/auth_controller.rb)<br/>
+# password_retrieval_controller.rb (expertiza/app/controllers/password_retrieval_controller.rb)<br/>
 
 === auth_controller.rb ===
 TODO @Manish
@@ -20,6 +20,27 @@ TODO @Manish
 The password_retrieval_controller deals with the process of updating and resetting the password for users, in case they have forgotten their password.  Comments were needed in many places in this file, and some comments that were there before had to be modified.  A user alert had to be modified to be more clear, and a hard-coded value had to be moved to a parameter.
 
 == List Of Changes ==
+password_retrieval_controller.rb:<br/>
+
+Method check_reset_url was renamed to a more descriptive check_token_validity: <br/>
+#TODO: check_token_validity.png <br/>
+
+A parameter was created for the token expiration time instead of hardcoding it: <br/>
+#TODO: token_time.png <br/>
+
+Descriptive comments were added to send_password: <br/>
+#TODO: send_password_comments.png <br/>
+
+A statement inside the reset_password method that was copied from the forgotten method was replaced with a call to the forgotten method: <br/>
+#TODO: change_to_forgotten.png <br/>
+#TODO: forgotten.png <br/>
+
+A code block inside the check_reset_url method that was copied from the reset_password method was replaced with a call to the reset_password method: <br/>
+#TODO: change_to_reset_password.png <br/>
+#TODO: reset_password.png <br/>
+
+An error message in the check_reset_url method was updated to be more descriptive to a user: <br/>
+#TODO: invalid_token_user_message.png <br/>
 
 == Testing Details ==
 
