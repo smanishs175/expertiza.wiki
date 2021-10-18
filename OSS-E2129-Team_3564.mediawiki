@@ -36,9 +36,12 @@ Rails filters are methods that run before or after a controller's action method 
 
 Rails support three types of filter methods:
 
-Before filters
-After filters
+Before filters,
+After filters,
 Around filters
+
+=====Reason for the need of Filters in Authentication Controller=====
+Calls to logger should be written as filters is that a call to a logger tends to be a full line of code.  If we put the full line of code everywhere that the logger needs to be called, the logger text tends to distract from the rest of the work done by the method.  It tends to pollute the code.  If it is an after_action, then it gets called automatically when the method finishes, without having to appear in the method at all.  It is a cleaner way of calling the logger.  It is a case of the Separation of Responsibility principle.
 
 
 
