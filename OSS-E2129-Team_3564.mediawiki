@@ -26,7 +26,7 @@ We have made the spelling changes as required. We changes Authorised to Authoriz
 =====Problem 2=====
 In line 79, I don’t understand why both branches of the conjunction are needed; there should be a comment explaining this.
 =====Solution2=====
-We have added comments as"Checking if both places have same params"
+We have added comments as "Checking if both places have same params"
 
 =====Problem 3=====
 Calls to logger should be written as before_ or after_filters on a method whenever possible.
@@ -54,7 +54,7 @@ Filter loggers are added to prioritize the method calls in function: <br/>
 The password_retrieval_controller deals with the process of updating and resetting the password for users, in case they have forgotten their password.  Comments were needed in many places in this file, and some comments that were there before had to be modified.  A user alert had to be modified to be more clear, and a hard-coded value had to be moved to a parameter.
 
 === filters.rb ===
-#TODO @manish
+@Manish 
 
 == List Of Changes ==
 
